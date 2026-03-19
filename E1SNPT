@@ -1,0 +1,14 @@
+# SNPT
+# infografia
+
+
+# Empezamos agregando el primero nombre SNPT
+print("Sofia")
+# Segundo agregamos el segundo nombre SNPT
+print("Nohemy")
+# Tercero agregamos el primer apellido
+print("Patzan")
+# Cuarto agregamos el segundo apellido
+print("Tzun")
+# Quinto agregamos el grado 
+print("Quinto computacion B")
